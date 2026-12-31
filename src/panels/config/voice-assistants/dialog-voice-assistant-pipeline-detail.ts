@@ -191,7 +191,7 @@ export class DialogVoiceAssistantPipelineDetail extends DirtyStateProviderMixin<
           <assist-pipeline-detail-conversation
             .hass=${this.hass}
             .data=${this._data}
-            keys="conversation_engine,conversation_language,prefer_local_intents"
+            keys="conversation_engine,conversation_language,prefer_local_intents,stream_short_responses"
             @value-changed=${this._valueChanged}
           ></assist-pipeline-detail-conversation>
           ${
@@ -295,6 +295,7 @@ export class DialogVoiceAssistantPipelineDetail extends DirtyStateProviderMixin<
         conversation_engine: data.conversation_engine!,
         conversation_language: data.conversation_language ?? null,
         prefer_local_intents: data.prefer_local_intents ?? true,
+        stream_short_responses: data.stream_short_responses ?? false,
         stt_engine: data.stt_engine ?? null,
         stt_language: data.stt_language ?? null,
         tts_engine: data.tts_engine ?? null,

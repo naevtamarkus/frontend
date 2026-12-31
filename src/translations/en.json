@@ -5657,6 +5657,8 @@
                   "conversation_language": "[%key:ui::panel::config::voice_assistants::assistants::pipeline::detail::form::language%]",
                   "prefer_local_intents": "Prefer handling commands locally",
                   "prefer_local_intents_description": "A command will first be sent to the local conversation agent. If the local agent does not handle the command, it will be sent to selected agent.",
+                  "stream_short_responses": "Stream short responses",
+                  "stream_short_responses_description": "Starts speaking the response while it is still being generated, including short progress messages. Streamed responses are not cached.",
                   "language": "Language",
                   "stt_engine": "Speech-to-text",
                   "stt_language": "[%key:ui::panel::config::voice_assistants::assistants::pipeline::detail::form::language%]",

@@ -50,13 +50,22 @@ export class AssistPipelineDetailConversation extends LitElement {
       }
 
       if (engine !== "conversation.home_assistant") {
-        fields.push({
-          name: "prefer_local_intents",
-          default: true,
-          selector: {
-            boolean: {},
+        fields.push(
+          {
+            name: "prefer_local_intents",
+            default: true,
+            selector: {
+              boolean: {},
+            },
           },
-        });
+          {
+            name: "stream_short_responses",
+            default: false,
+            selector: {
+              boolean: {},
+            },
+          }
+        );
       }
 
       return fields;
